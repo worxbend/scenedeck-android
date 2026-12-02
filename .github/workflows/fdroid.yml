@@ -23,7 +23,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v6
       - uses: android-actions/setup-android@v4
       - run: sdkmanager "platforms;android-37.0"
-      - uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v7
       - name: Build without QR scanner or upload signing credentials
         run: |
           ./gradlew :app:assembleDebug :app:assembleRelease :app:writeReleaseRuntimeDependencies \
