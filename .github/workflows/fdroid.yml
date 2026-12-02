@@ -35,7 +35,7 @@ jobs:
             --apk app/build/outputs/apk/release/app-release-unsigned.apk \
             --dependencies app/build/reports/fdroid/release-runtime-dependencies.txt \
             --source-ref HEAD
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: scenedeck-fdroid-unsigned
           path: |
